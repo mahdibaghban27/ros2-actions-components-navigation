@@ -1,5 +1,8 @@
 # ROS 2 navigation implemented in C++ using **Actions**, **TF2**, and **Components**.
 
+![Demo](RT2_Simulation_demo.gif)
+
+
 The package moves the robot from the `bme_gazebo_sensors` simulation environment to user-defined target poses:
 
 ```text
